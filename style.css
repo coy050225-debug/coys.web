@@ -1,0 +1,84 @@
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    font-family: Arial;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: #111827;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: #22c55e;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+#mesaj {
+    margin-top: 10px;
+    color: #22c55e;
+}
+/* tema sistemi */
+:root {
+    --bg: #0f172a;
+    --text: white;
+    --card: #1e293b;
+    --btn: #22c55e;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.card {
+    background: var(--card);
+}
+
+button {
+    background: var(--btn);
+}
+.price {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.price-tag {
+    font-size: 26px;
+    font-weight: bold;
+    color: #22c55e;
+}
+
+.featured {
+    border: 1px solid #22c55e;
+    box-shadow: 0 0 20px rgba(34,197,94,0.4);
+    transform: scale(1.05);
+}
+
+.featured:hover {
+    transform: scale(1.08);
+}

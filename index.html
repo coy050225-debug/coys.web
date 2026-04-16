@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coys.web | Digital Agency</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(120deg,#0f172a,#0b1220,#111827);
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICLES */
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 50px;
+backdrop-filter:blur(15px);
+background:rgba(0,0,0,0.4);
+z-index:10;
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+font-weight:bold;
+font-size:20px;
+letter-spacing:1px;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:#ddd;
+transition:.3s;
+}
+
+nav a:hover{
+color:#22c55e;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:70px;
+background:linear-gradient(90deg,#22c55e,#38bdf8);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+opacity:.7;
+margin-top:10px;
+font-size:18px;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:12px;
+background:linear-gradient(90deg,#22c55e,#16a34a);
+color:white;
+cursor:pointer;
+transition:.3s;
+font-weight:bold;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px rgba(34,197,94,0.4);
+}
+
+/* SECTIONS */
+section{
+padding:100px 20px;
+text-align:center;
+}
+
+h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+/* CARDS */
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.card{
+width:270px;
+padding:25px;
+border-radius:16px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.05);
+transition:.3s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:rgba(34,197,94,0.1);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.price-tag{
+font-size:28px;
+color:#22c55e;
+font-weight:bold;
+margin:10px 0;
+}
+
+.featured{
+border:1px solid #22c55e;
+transform:scale(1.08);
+box-shadow:0 0 25px rgba(34,197,94,0.3);
+}
+
+/* CONTACT */
+.contact-box{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.contact-card{
+width:260px;
+padding:20px;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+transition:.3s;
+}
+
+.contact-card:hover{
+transform:translateY(-8px);
+}
+
+/* MODAL (kullanılmıyor ama duruyor) */
+#modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+justify-content:center;
+align-items:center;
+z-index:20;
+}
+
+.modal-box{
+background:#111827;
+padding:25px;
+border-radius:14px;
+width:320px;
+box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin-top:10px;
+border-radius:8px;
+border:none;
+outline:none;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+opacity:.6;
+border-top:1px solid rgba(255,255,255,0.05);
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+<div class="logo">Coys.web</div>
+<nav>
+<a href="#home">Ana</a>
+<a href="#services">Hizmetler</a>
+<a href="#pricing">Fiyatlar</a>
+<a href="#contact">İletişim</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<h1>Coys.web</h1>
+<p>Premium Web Tasarım & Yazılım Ajansı</p>
+
+<button class="btn" onclick="window.open('https://discord.gg/VNGx3ShR')">
+Discord'a Katıl
+</button>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Hizmetler</h2>
+<div class="cards">
+<div class="card">Modern Web Development</div>
+<div class="card">UI / UX Design</div>
+<div class="card">Özel Yazılım Çözümleri</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+<h2>Satın Alma Paketleri</h2>
+<div class="cards">
+
+<div class="card">
+<h3>Standart</h3>
+<div class="price-tag">400 TL</div>
+<p>Temel web site kurulumu</p>
+<button class="btn" onclick="buy()">Satın Al</button>
+</div>
+
+<div class="card featured">
+<h3>Plus</h3>
+<div class="price-tag">700 TL</div>
+<p>Profesyonel tasarım + optimizasyon</p>
+<button class="btn" onclick="buy()">Satın Al</button>
+</div>
+
+<div class="card">
+<h3>Pro</h3>
+<div class="price-tag">1000 TL</div>
+<p>Full sistem + özel geliştirme</p>
+<button class="btn" onclick="buy()">Satın Al</button>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>İletişim</h2>
+<div class="contact-box">
+
+<div class="contact-card">
+<h3>Discord</h3>
+<p>Hızlı destek & sipariş</p>
+<button class="btn" onclick="window.open('https://discord.gg/VNGx3ShR')">Aç</button>
+</div>
+
+<div class="contact-card">
+<h3>E-Mail</h3>
+<p>coy050225@gmail.com</p>
+</div>
+
+<div class="contact-card">
+<h3>Destek</h3>
+<p>7/24 aktif sistem</p>
+</div>
+
+</div>
+</section>
+
+<footer>© 2026 Coys.web - All Rights Reserved</footer>
+
+<!-- MODAL (artık kullanılmıyor) -->
+<div id="modal">
+<div class="modal-box">
+<h3>Sipariş Oluştur</h3>
+<input id="name" placeholder="Ad Soyad">
+<textarea id="desc" placeholder="Proje detayları"></textarea>
+<button class="btn">Gönder</button>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+particlesJS("particles-js",{
+particles:{
+number:{value:80},
+size:{value:3},
+move:{speed:2}
+}
+});
+
+// SADECE DISCORD YÖNLENDİRME
+function buy(){
+window.open("https://discord.gg/VNGx3ShR", "_blank");
+}
+</script>
+
+</body>
+</html>
